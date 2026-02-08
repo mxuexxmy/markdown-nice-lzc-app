@@ -1,0 +1,23 @@
+lzc-sdk-version: "0.1"
+name: Markdown Nice
+package: xyz.mxue.mdnice
+version: 0.0.1
+description: 支持自定义样式的 Markdown 编辑器
+homepage: https://github.com/mdnice/markdown-nice
+author: mdnice
+application:
+  subdomain: mdnice
+  background_task: false
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://mdnice.xyz.mxue.mdnice.lzcapp:80/
+services:
+  mdnice:
+    image: registry.lazycat.cloud/mxuexxmy/howie6879/mdnice:43656f10786fa256
+unsupported_platforms:
+  - ios
+  - android
+  - tvos

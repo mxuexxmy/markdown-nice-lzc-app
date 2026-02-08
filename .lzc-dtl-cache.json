@@ -1,0 +1,38 @@
+{
+  "name": "Markdown Nice",
+  "package": "xyz.mxue.mdnice",
+  "description": "支持自定义样式的 Markdown 编辑器",
+  "homepage": "https://github.com/mdnice/markdown-nice",
+  "author": "mdnice",
+  "app_features": [],
+  "subdomain": "mdnice",
+  "version": "0.0.1",
+  "iconPath": "favicon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [
+    "ios",
+    "android",
+    "tvos"
+  ],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "mdnice_9000_80": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_weihanli_mdnice_latest": {
+    "originalImage": "weihanli/mdnice:latest",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/weihanli/mdnice:ed1ec25b239e1979",
+    "timestamp": "2025-04-09T14:18:01.856Z"
+  },
+  "image_howie6879_mdnice_22.02.11": {
+    "originalImage": "howie6879/mdnice:22.02.11",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/howie6879/mdnice:43656f10786fa256",
+    "timestamp": "2025-04-09T14:26:20.958Z"
+  }
+}

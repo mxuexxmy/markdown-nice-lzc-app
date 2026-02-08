@@ -1,0 +1,6 @@
+services:
+  mdnice:
+    image: howie6879/mdnice:22.02.11
+    container_name: mdnice
+    ports:
+      - "9000:80"
